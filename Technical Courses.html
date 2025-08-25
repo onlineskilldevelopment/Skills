@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Mega Pack Bundle | Digital Solutions Labs</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .instructions {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .instructions h2 {
+            margin-bottom: 15px;
+            color: #4ecdc4;
+        }
+        
+        .instructions ul {
+            list-style-type: none;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .instructions li i {
+            position: absolute;
+            left: 0;
+            top: 3px;
+            color: #4ecdc4;
+        }
+        
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+        
+        .course-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .course-header {
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+        
+        .course-content {
+            padding: 20px;
+            display: none;
+        }
+        
+        .course-content.active {
+            display: block;
+        }
+        
+        .course-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #4ecdc4;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .course-link:hover {
+            background: #2a9d8f;
+        }
+        
+        .contact-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .contact-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #4ecdc4;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+        }
+        
+        .contact-card h3 {
+            margin-bottom: 15px;
+            color: #4ecdc4;
+        }
+        
+        .contact-card p {
+            margin-bottom: 10px;
+        }
+        
+        .contact-card a {
+            color: #4ecdc4;
+            text-decoration: none;
+        }
+        
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            .courses-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>40+ Business Mega Pack Bundle</h1>
+            <p class="subtitle">(UPDATED LINKS) - Your Complete Digital Solutions Resource</p>
+        </header>
+        
+        <section class="instructions">
+            <h2>Please Read Before Download</h2>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Install Wintar Software to Extract Files</li>
+                <li><i class="fas fa-check-circle"></i> All Files are Password Protected - <strong>Password: a123</strong></li>
+                <li><i class="fas fa-check-circle"></i> Use Google account to download data</li>
+                <li><i class="fas fa-check-circle"></i> Download link Valid for Lifetime</li>
+            </ul>
+        </section>
+        
+        <h2 style="text-align: center; margin-bottom: 20px; color: #4ecdc4;">Available Courses & Resources</h2>
+        
+        <div class="courses-grid">
+            <!-- Course cards will be generated here -->
+        </div>
+        
+        <section class="contact-section">
+            <h2>Contact Me</h2>
+            <p>Have questions or need support? Reach out to us!</p>
+            
+            <div class="contact-info">
+                <div class="contact-card">
+                    <h3>Lucky</h3>
+                    <p><i class="fas fa-phone"></i> +91 9580975963</p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>Aditya</h3>
+                    <p><i class="fas fa-phone"></i> +91 8435688213</p>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>Email Support</h3>
+                    <p><i class="fas fa-envelope"></i> support@digitalsolutionslabs.com</p>
+                    <p><small>Just send an email when you need any support</small></p>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2023 Digital Solutions Labs. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Course data extracted from the PDF
+        const courses = [
+            {
+                title: "Database",
+                description: "Comprehensive business database resource.",
+                link: "https://drive.google.com/file/d/1WPsZNFS-hSDUsIv01Rk7q1UlhwWAqcpw/view?usp=sharing"
+            },
+            {
+                title: "Icons, Motion Graphics, Graphics Library",
+                description: "Collection of icons, motion graphics and graphics library.",
+                link: "https://drive.google.com/drive/folders/1Ef1fzA9VqF3WHAEPCOy0mXAmD-eSzvXv"
+            },
+            {
+                title: "Infographics",
+                description: "Professional infographics pack.",
+                link: "https://drive.google.com/file/d/13fYJqt0GyCVYMI7Vpi-fGqZWRxd8kt5k/view"
+            },
+            {
+                title: "Logos",
+                description: "Collection of professional logo designs.",
+                link: "https://drive.google.com/file/d/1pxqWB5NKssBMzGYGmWoq81KtwAgTMGCA/view"
+            },
+            {
+                title: "Graphics Library",
+                description: "Extensive graphics library for all your design needs.",
+                link: "https://drive.google.com/file/d/1amkY5AK237rYVCT5ySy5_Yujtl3uNO_v/view"
+            },
+            {
+                title: "Business Card",
+                description: "Professional business card templates.",
+                link: "https://drive.google.com/file/d/1PDtjrNouAq992wRCFLALb_oTyua-NC7D/view"
+            },
+            {
+                title: "Leatherhead, Visiting, Flyers, Tri Fold Brochure",
+                description: "Collection of leatherhead designs, visiting cards, flyers, and tri-fold brochures.",
+                link: "https://drive.google.com/drive/u/0/folders/1zOol-K5M4yMPRVbOrl0apSMnPSJZpS1y"
+            },
+            {
+                title: "Flyers",
+                description: "Professional flyer templates.",
+                link: "https://drive.google.com/file/d/1oRj4bOM19xtj6SH9-9Qwf-4VGiGpmMRz/view"
+            },
+            {
+                title: "Photoshop Program",
+                description: "Photoshop resources and tools.",
+                link: "https://drive.google.com/drive/folders/1b6PKEUFKyu7216GlxvcVlt7qFARBkJGb"
+            },
+            {
+                title: "8000+ Lightroom Preset",
+                description: "Massive collection of Lightroom presets.",
+                link: "https://drive.google.com/file/d/1cT5ilFpRi9htbAfCFdhbw1-S8oR0YtQq/view?usp=sharing"
+            },
+            {
+                title: "20+ Free Video Courses",
+                description: "Collection of free video courses.",
+                link: "https://mega.nz/folder/gfIRjYh&#zOLbLHkZ4pT4ed_Xb5COwQ"
+            },
+            {
+                title: "Wedding Collection",
+                description: "Resources for wedding designs and templates.",
+                link: "https://drive.google.com/drive/folders/1u9OiHpdzwaQrLKUO9jBr8r28qDOUkOiZ"
+            },
+            {
+                title: "100+ Business Card",
+                description: "Large collection of business card templates.",
+                link: "https://drive.google.com/file/d/1PDtjrNouAq992wRCFLALb_oTyua-NC7D/view?usp=sharing"
+            },
+            {
+                title: "Festival Banner Pack 1",
+                description: "Festival banner designs pack 1.",
+                link: "https://drive.google.com/file/d/1p6AKqf5ycum_qP1qRqKlF5djnb5723KS/view?usp=sharing"
+            },
+            {
+                title: "Festival Banner Pack 2",
+                description: "Festival banner designs pack 2.",
+                link: "https://drive.google.com/file/d/1X_hq16qzhJyjSQWT1ZPkbNYzZEh0dok8/view?usp=sharing"
+            },
+            {
+                title: "Festival Banner Pack 3",
+                description: "Festival banner designs pack 3.",
+                link: "https://drive.google.com/drive/folders/1yILzfZ81lkQZQes-NwVCKX9IYMCqd5jq?usp=sharing"
+            },
+            {
+                title: "Social Media Premium Bundle Pack 1",
+                description: "Premium social media resources pack 1.",
+                link: "https://drive.google.com/file/d/1ZzUxO3MdLLBdqYsSteR_xkNLZZOyyVB4/view?usp=sharing"
+            },
+            {
+                title: "Social Media Premium Bundle Pack 2",
+                description: "Premium social media resources pack 2.",
+                link: "https://drive.google.com/file/d/1WyiRCYJ3FQ59_wP40QKyfAVtpf6-hoDT/view?usp=sharing"
+            },
+            {
+                title: "100+ Flyer Templates Package",
+                description: "Large collection of flyer templates.",
+                link: "https://drive.google.com/file/d/1oRj4bOM19xtj6SH9-9Owf-4VGiGpmMRz/view?usp=sharing"
+            },
+            {
+                title: "300+ Social Media Premium Bundle",
+                description: "Massive social media resources bundle.",
+                link: "https://drive.google.com/file/d/1iQHCyCzULEy3n2qYkh_r7GJNfVofu0Dv/view?usp=sharing"
+            },
+            {
+                title: "500+ Resumes/CVV",
+                description: "Large collection of resume and CV templates.",
+                link: "https://drive.google.com/file/d/1JleDf-U-Ipn3qp6BOKQQT6nIhQIUngou/view?usp=sharing"
+            },
+            {
+                title: "80+ Calendar",
+                description: "Collection of calendar templates.",
+                link: "https://drive.google.com/file/d/1NHkSykyeF7Zq-P4-_71ydONEv2zXQXTK/view?usp=sharing"
+            },
+            {
+                title: "1000+ PSD Graphic Data",
+                description: "Massive PSD graphics collection.",
+                link: "https://drive.google.com/file/d/1amkYSAK237rYVCT5ySy5_YujtI3uN0_v/view?usp=sharing"
+            },
+            {
+                title: "Brouchers Pack 1",
+                description: "Brochure templates pack 1.",
+                link: "https://drive.google.com/file/d/11p0D7dbDd4pvfWqGci4IPOFBYSIotVPL/view?usp=sharing"
+            },
+            {
+                title: "Brouchers Pack 2",
+                description: "Brochure templates pack 2.",
+                link: "https://drive.google.com/file/d/1dxt7c5cSkskhvsFJWDP0rT0q3OvDast6/view?usp=sharing"
+            },
+            {
+                title: "Flyer Templates",
+                description: "Additional flyer templates collection.",
+                link: "https://drive.google.com/file/d/1CmeTPJ4qk7hYoD_X270jBDyctT24vzU6/view?usp=sharing"
+            },
+            {
+                title: "Visiting Cards, Letterheads, Logos, etc",
+                description: "Collection of visiting cards, letterheads, logos and more.",
+                link: "https://drive.google.com/folderview?id=1zOol-K5M4yMPRVbOrl0apSMnPSJZpS1y"
+            },
+            {
+                title: "HD Icons, Motion Graphics, Infographics, Graphics Library",
+                description: "High-definition icons, motion graphics, infographics, and graphics library.",
+                link: "https://drive.google.com/drive/folders/1Ef1fZA9VqF3WHAEPCOy0mXAmD-eSzvXv?usp=sharin_q"
+            },
+            {
+                title: "Visiting Cards (CDR)",
+                description: "Visiting cards in CDR format.",
+                link: "https://drive.google.com/file/d/1PDtjrNouAg992wRCFLALb_oTyua-NC7D/view"
+            },
+            {
+                title: "Calendar, Digital V Card, Wedding Album, PSD Cards, Clip Art",
+                description: "Collection of calendars, digital v cards, wedding albums, PSD cards, and clip art.",
+                link: "https://drive.google.com/drive/u/1/folders/1MniMCySNZh4tOQVnDnZbMIH27Q3Yy7hS"
+            },
+            {
+                title: "CVV/RESUME TEMPLATES",
+                description: "CV and resume templates collection.",
+                link: "https://drive.google.com/file/d/1JleDf-U-Ipn3qp6BOKQQTfnIhQIUngou/view"
+            },
+            {
+                title: "Response To Review Templates",
+                description: "Templates for responding to reviews.",
+                link: "https://drive.google.com/file/d/1XaxUold9a194MZzqqqfCEKvaYUURj9R6/view"
+            },
+            {
+                title: "LinkedIn Message Script",
+                description: "Scripts for LinkedIn messaging.",
+                link: "https://drive.google.com/file/d/1fnzbvRockK7oXBpDjYTHFPqC02qikTTN/view"
+            },
+            {
+                title: "Instagram Direct Message Templates",
+                description: "Templates for Instagram direct messages.",
+                link: "https://drive.google.com/file/d/1Vcyq_YMJcU3ZuleSUbnGimweBK4oOQve/view"
+            },
+            {
+                title: "Client Pitching Script Templates (Updated 2021)",
+                description: "Updated client pitching script templates.",
+                link: "https://drive.google.com/file/d/1nul_TUibSVLV7cAVmeUMoGWcClbtRvKOh/view"
+            },
+            {
+                title: "9 Email Sales Script",
+                description: "Collection of email sales scripts.",
+                link: "https://drive.google.com/file/d/1sT2xW47-cvDlCqebI4ZvxLSoMjvyTC2R/view"
+            },
+            {
+                title: "SOCIAL MEDIA CALENDAR",
+                description: "Social media calendar templates.",
+                link: "https://drive.google.com/file/d/1p_nNiMRrs86ixzT0Rt1xmfVKvWWq3cOz/view"
+            },
+            {
+                title: "CorelDraw Pack",
+                description: "CorelDraw resources and templates.",
+                link: "https://drive.google.com/drive/folders/1dHDdZFwxzd7dAwqFzNHDO1Up3eRWxNWN"
+            },
+            {
+                title: "Adobe Illustrator CC 2017 Full Version x64",
+                description: "Adobe Illustrator CC 2017 full version.",
+                link: "https://drive.google.com/file/d/1y7GlctUcbJznERGbzAzvNeSx5ud5aIR2/view"
+            },
+            {
+                title: "Facebook & WhatsApp Group Links",
+                description: "Useful Facebook and WhatsApp group links.",
+                link: "https://drive.google.com/file/d/1DkZ2PUTjQSRVQ569jbWK60VfMqndLSh/view?usp=sharing"
+            },
+            {
+                title: "340+ Marketing Tools, Theme & Plugin",
+                description: "Large collection of marketing tools, themes, and plugins.",
+                link: "https://meqa.nz/folder/IUdinDrS#HEBfpSVScF1olNEHA2hddg/folder/4UNi2bzQ"
+            },
+            {
+                title: "WhatsApp Software",
+                description: "WhatsApp software resources.",
+                link: "https://meqa.nz/folder/IUdinDrS#HEBfpSVScF1olNEHA2hddg/folder/cJNqHZiY"
+            },
+            {
+                title: "Website Codes & Plugins",
+                description: "Website code and plugin resources.",
+                link: "https://meqa.nz/folder/IUdinDrS#HEBfpSVScF1olNEHA2hddg/folder/xMNCHBZL"
+            },
+            {
+                title: "Apps Code",
+                description: "App code resources.",
+                link: "https://drive.google.com/file/d/1TNglicXR887HoqZT3qkgJhFwZH5bPfqm/view?usp=sharing"
+            },
+            {
+                title: "Digital Marketing Courses",
+                description: "Digital marketing course materials.",
+                link: "https://meqa.nz/folder/IUdinDrS#HEBfpSVScF1olNEHA2hddg/folder/ldf-ASJRC"
+            },
+            {
+                title: "Premium Digital Marketing ebooks",
+                description: "Premium digital marketing eBooks.",
+                link: "https://drive.google.com/drive/folders/1UqH16emX3GVqDD0xxqq82WjpxqaUM2Px?usp=sharing"
+            },
+            {
+                title: "T Shirt Design",
+                description: "T-shirt design resources.",
+                link: "https://drive.google.com/file/d/1kqtKDN4tvqEk9cyWMABXQXVlmHspH32bW/view?usp=sharing"
+            },
+            {
+                title: "Premium Fonts",
+                description: "Premium font collection.",
+                link: "https://drive.google.com/file/d/1LkJOL4CohTAN1Z3qqM0Z8c0qM7MbMdRK/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 1",
+                description: "Travel-related design resources pack 1.",
+                link: "https://drive.google.com/file/d/1PcieteORUGzpLNTk2q-W7Uo0XEwia2yi/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 2",
+                description: "Travel-related design resources pack 2.",
+                link: "https://drive.google.com/file/d/1rML2Je2pllWOMWsVxAqNy1K3GPxJRQ-2/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 4",
+                description: "Travel-related design resources pack 4.",
+                link: "https://drive.google.com/file/d/1rCcWFriJGAhiyAlTa7kFTrJnO1T4_vIH/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 5",
+                description: "Travel-related design resources pack 5.",
+                link: "https://drive.google.com/file/d/11AxbA-8PKZQ6NciPCURZG32h-Dc2CT/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 6",
+                description: "Travel-related design resources pack 6.",
+                link: "https://drive.google.com/file/d/1TrUqS8ZPhtxFvS_4XbKEXzuV-h3xSKLt/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 7",
+                description: "Travel-related design resources pack 7.",
+                link: "https://drive.google.com/file/d/18_KLXQPt2bMFbYjxYbizP2UAdC272084/view?usp=sharing"
+            },
+            {
+                title: "Travel Package 8",
+                description: "Travel-related design resources pack 8.",
+                link: "https://drive.google.com/file/d/1dZ4wb_S_vv8veeak2GVN1snps4q0sXwu/view?usp=sharing"
+            },
+            {
+                title: "Premium Real Estate Banner Package",
+                description: "Premium real estate banner designs.",
+                link: "https://drive.google.com/drive/folders/1kGMBDA5h_2rViBySEEMwN9m1Uqpiux0d?usp=sharing"
+            },
+            {
+                title: "Grocery Banner Package",
+                description: "Grocery banner designs.",
+                link: "https://drive.google.com/drive/folders/1wp3dwBBa1iv4DmM52A45BL-l6z3OpueC?usp=sharing"
+            },
+            {
+                title: "Education Banner package",
+                description: "Education banner designs.",
+                link: "https://drive.google.com/drive/folders/1zeFT_e2XEmmocQbUqGFZtiU4yqXz-4Gm?usp=sharing"
+            },
+            {
+                title: "Dental Care Banner",
+                description: "Dental care banner designs.",
+                link: "https://drive.google.com/drive/folders/1umxvUPCNrZaB1PY_ehm45oAsDpoLL-xo?usp=sharing"
+            },
+            {
+                title: "Automobile Lubricant Oil Banner",
+                description: "Automobile lubricant oil banner designs.",
+                link: "https://drive.google.com/drive/folders/1Wp6O9R5hziRNCONlFibzOydfNSnOiD3V?usp=sharing"
+            },
+            {
+                title: "100+ Restaurant Banner",
+                description: "Large collection of restaurant banner designs.",
+                link: "https://drive.google.com/file/d/1TGnddBMay3m50xWqblRq38QqvbrkJDcl/view?usp=sharing"
+            }
+        ];
+
+        // Generate course cards
+        const coursesGrid = document.querySelector('.courses-grid');
+        
+        courses.forEach((course, index) => {
+            const card = document.createElement('div');
+            card.className = 'course-card';
+            card.innerHTML = `
+                <div class="course-header">
+                    <h3>${course.title}</h3>
+                </div>
+                <div class="course-content" id="content-${index}">
+                    <p>${course.description}</p>
+                    <a href="${course.link}" target="_blank" class="course-link">Download Now</a>
+                </div>
+            `;
+            
+            card.addEventListener('click', () => {
+                // Close all other open course contents
+                document.querySelectorAll('.course-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                
+                // Open this course's content
+                const content = card.querySelector('.course-content');
+                content.classList.add('active');
+            });
+            
+            coursesGrid.appendChild(card);
+        });
+    </script>
+</body>
+</html>
